@@ -1,0 +1,19 @@
+
+> code-intelligence-ai@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.9 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.19:3000
+✓ Ready in 1084ms
+
+○ Compiling / ...
+ GET / 200 in 7.5s (next.js: 6.6s, application-code: 958ms)
+ GET / 200 in 120ms (next.js: 8ms, application-code: 112ms)
+✓ Compiled in 255ms
+ GET / 200 in 299ms (next.js: 194ms, application-code: 105ms)
+✓ Compiled in 316ms
+ GET / 200 in 153ms (next.js: 92ms, application-code: 61ms)
+✓ Compiled in 131ms
+ GET / 200 in 210ms (next.js: 166ms, application-code: 45ms)
+ GET / 200 in 317ms (next.js: 10ms, application-code: 307ms)
